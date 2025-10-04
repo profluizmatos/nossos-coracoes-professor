@@ -1,0 +1,33 @@
+# Arquivos temporários
+*.tmp
+*.temp
+*~
+
+# Logs
+*.log
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
+
+# Configurações locais
+config.local.py
+.env
+
+# Cache Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Arquivos de backup
+*.bak
+*.backup
+
+# Arquivos muito grandes (opcional - remover se quiser versionar)
+# *.mp4
+# *.mp3
+
+# Chaves de API (segurança)
+api_keys.txt
+secrets.txt
